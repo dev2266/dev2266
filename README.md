@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Devadarsh
 
-<!--
-**dev2266/dev2266** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer building React/TypeScript apps.
 
-Here are some ideas to get you started:
+## Featured Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Sculptr Lab](https://github.com/dev2266/sculptr-lab-app)
+
+Premium fitness tracking web app with anatomical muscle-recovery dashboard, workout logging and nutrition tracking.
+
+## Tech Stack
+
+React · TypeScript · Vite · Tailwind CSS · Capacitor · Firebase
+
+## Currently
+
+Currently building fitness and commerce products.
