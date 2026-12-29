@@ -22,7 +22,7 @@ Premium fitness tracking web app with anatomical muscle-recovery dashboard, work
 
 Life tracker and personal vault for Android and Web — documents, job applications, appointments, bills and everyday money in one place, with expiry reminders, voice quick-add in Malayalam, English and Hindi, a monthly money tracker, and optional cross-device sync. Available in 8 languages.
 
-- **Live demo:** [keptall-daqxuzzzzs-projects.vercel.app](https://keptall-daqxuzzzzs-projects.vercel.app) — choose "Explore with sample data" to look around
+- **Live demo:** [keptall-dbr.vercel.app](https://keptall-dbr.vercel.app) — choose "Explore with sample data" to look around
 - **Tech:** Flutter · Dart · SQLite · Supabase · Vercel
 
 | Home | Paisa (money) | Petti (vault) |
